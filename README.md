@@ -236,8 +236,8 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
       <p class="lead">&nbsp;</p>
       <dl class="skills">
         <dt>Design</dt><dd>Fusion 360, SolidWorks, ANSYS</dd>
-        <dt>Analysis</dt><dd>CFD (ANSYS), FEA, 3D design and simulation</dd>
-        <dt>Research</dt><dd>VTOL and drone design, AUV and rocket design, CFD analysis, Martian terrain modelling and motion analysis</dd>
+        <dt>Analysis</dt><dd>CFD (ANSYS), FEA, 3D design and simulation, Reverse engineering</dd>
+        <dt>Research</dt><dd>VTOL and drone design, AUV and rocket design, CFD analysis, Structural analysis, Martian terrain modelling and motion analysis</dd>
         <dt>Aerospace and defence</dt><dd>Aerodynamics, rocket propulsion, CFD, drone and UAV systems, autonomous systems</dd>
         <dt>Mechanical</dt><dd>Manufacturing, testing and analysis</dd>
         <dt>Leadership and creative</dt><dd>Project management, event management and organisation, product branding, entrepreneurship</dd>
@@ -252,7 +252,7 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
       <div>
         <div class="row">
           <div><h3>KCG College of Technology</h3></div>
-          <div><p class="role">Aeronautical Engineering</p><p>Pre-final year</p></div>
+          <div><p class="role">Aeronautical Engineering</p><p>Pre-final year(2024 - 2028)</p></div>
         </div>
         <div class="row">
           <div><h3>Sacred Heart Matriculation Higher Secondary School</h3><p class="where">2016 to 2023</p></div>
