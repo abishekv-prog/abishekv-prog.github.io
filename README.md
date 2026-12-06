@@ -3,7 +3,7 @@
 Pre-final year **Aeronautical Engineering** student at KCG College of Technology, Chennai.
 I work on aerodynamics, ANSYS CFD analysis and CAD modelling across rockets, drones, underwater vehicles and industrial machinery.
 
-**Portfolio website:** https://abishekvijay132-prog.github.io
+**Portfolio website:** https://abishekv-prog.github.io
 
 ### Internships
 - **CFD Engineer (project intern), Infinite Solutions:** 1D flue gas flow simulation using DWSIM and ANSYS Fluent
